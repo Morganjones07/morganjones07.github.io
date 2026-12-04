@@ -180,3 +180,43 @@ footer {
         margin: 0 12px;
     }
 }
+/* Projects page */
+
+.project-list {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+}
+
+.project-detail {
+    background-color: white;
+    padding: 40px;
+    margin-bottom: 30px;
+    border: 1px solid #E5D5D5;
+    border-radius: 8px;
+}
+
+.project-detail .number {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #8C686E;
+    margin: 0;
+}
+
+.project-detail h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 10px;
+}
+
+.new-feature {
+    background-color: #F0E2E2;
+    border-left: 5px solid #8C686E;
+}
+
+@media (max-width: 700px) {
+    .project-detail {
+        padding: 25px;
+    }
+}
