@@ -220,3 +220,97 @@ footer {
         padding: 25px;
     }
 }
+/* Imagery and slideshow */
+
+.gallery {
+    max-width: 950px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #E5D5D5;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.gallery figure {
+    margin: 20px 0;
+}
+
+.gallery img {
+    display: block;
+    max-width: 100%;
+    max-height: 500px;
+    width: auto;
+    height: auto;
+    margin: auto;
+    border-radius: 6px;
+}
+
+.gallery figcaption {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #8C686E;
+    margin-top: 15px;
+}
+
+/* Slideshow navigation buttons */
+
+.gallery-controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery-controls button {
+    background-color: #8C686E;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.gallery-controls button:hover {
+    background-color: #453B40;
+}
+
+#slide-counter {
+    font-size: 14px;
+    color: #8C686E;
+}
+
+/* Project description */
+
+.gallery-description {
+    max-width: 950px;
+    margin: 0 auto 50px;
+    padding: 40px;
+    background-color: #F0E2E2;
+    border-radius: 8px;
+}
+
+.gallery-description h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+/* Mobile-friendly gallery */
+
+@media (max-width: 700px) {
+    .gallery {
+        margin: 0 15px 30px;
+        padding: 20px;
+    }
+
+    .gallery-description {
+        margin: 15px;
+        padding: 25px;
+    }
+}
