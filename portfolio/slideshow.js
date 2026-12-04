@@ -9,19 +9,20 @@ const images = [
 ];
 
 const captions = [
-    "Competition",
-    "Teamwork",
-    "Dedication",
-    "College Life",
-    "Beyond the Court"
+    "Making Memories",
+    "Game Day",
+    "Oredigger Pride",
+    "Life on the Road",
+    "Stronger Together"
 ];
 
 const descriptions = [
-    "Volleyball competition",
-    "Time with my teammates",
-    "Dedication to my sport",
-    "My college experience",
-    "Life outside of volleyball"
+    "Montana Tech volleyball teammates dressed in costumes on the court",
+    "A Montana Tech volleyball player attacking the ball during a match",
+    "Volleyball media day portrait in an Orediggers uniform",
+    "Teammates traveling with backpacks and luggage at sunset",
+    "Volleyball teammates huddling together on the court"
+];
 ];
 
 let currentImage = 0;
